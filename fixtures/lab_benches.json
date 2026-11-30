@@ -1,0 +1,6 @@
+[
+  {"code": "BENCH-A", "name": "铜套合速算台", "location": "昭通交割化验楼一层", "instrument": "XRF-铜套", "status": "idle", "note": ""},
+  {"code": "BENCH-B", "name": "多元素 ICP 台", "location": "昭通交割化验楼二层", "instrument": "ICP-OES", "status": "busy", "note": "班组长复核档"},
+  {"code": "BENCH-C", "name": "铁矿全水红外台", "location": "嘉峪关联检中心", "instrument": "红外水分仪", "status": "idle", "note": ""},
+  {"code": "BENCH-AU", "name": "火试金台", "location": "锡林浩特中外合营化验室", "instrument": "灰吹炉", "status": "calibrating", "note": "标准金箔标定中"}
+]

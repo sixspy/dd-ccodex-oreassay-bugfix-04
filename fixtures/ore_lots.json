@@ -1,0 +1,8 @@
+[
+  {"code": "LOT-CU-2401", "mine_id": 1, "ore_kind": "铜精矿", "gross_tonnes": 5200, "status": "assaying", "sampled_at": 1732801000, "note": "东川发到昭通交割库"},
+  {"code": "LOT-CU-2402", "mine_id": 1, "ore_kind": "铜精矿", "gross_tonnes": 4800, "status": "open", "sampled_at": 1732802000, "note": "待封样"},
+  {"code": "LOT-FE-2403", "mine_id": 2, "ore_kind": "铁精矿", "gross_tonnes": 15000, "status": "settling", "sampled_at": 1732800500, "note": "镜铁精矿船货备货"},
+  {"code": "LOT-AU-2404", "mine_id": 3, "ore_kind": "金矿石", "gross_tonnes": 800, "status": "released", "sampled_at": 1732799000, "note": "已发运"},
+  {"code": "LOT-CU-2405", "mine_id": 4, "ore_kind": "铜精矿", "gross_tonnes": 6100, "status": "open", "sampled_at": 1732803000, "note": "会理铜矿新批"},
+  {"code": "LOT-FE-2406", "mine_id": 2, "ore_kind": "铁精矿", "gross_tonnes": 12000, "status": "assaying", "sampled_at": 1732801500, "note": "嘉峪关头程铁路"}
+]

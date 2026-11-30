@@ -1,0 +1,4 @@
+[
+  {"code": "LK-SEED-01", "resource_key": "bench:2", "holder": "assayer", "action": "acquire", "reason": "ICP 批次占用", "created_at": 1732801250},
+  {"code": "LK-SEED-02", "resource_key": "lot:3-settle", "holder": "assayer", "action": "acquire", "reason": "交割回写", "created_at": 1732801950}
+]

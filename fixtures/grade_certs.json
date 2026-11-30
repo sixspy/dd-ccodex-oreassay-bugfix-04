@@ -1,0 +1,6 @@
+[
+  {"code": "GC-CU-9001", "sample_id": 1, "assay_run_id": 1, "cert_kind": "official", "status": "active", "cu_grade": 22.35, "fe_grade": 18.2, "au_grade": 0.12, "issued_at": 1732801900, "issued_by": "assayer", "note": "正式品位证"},
+  {"code": "GC-FE-9002", "sample_id": 3, "assay_run_id": 2, "cert_kind": "official", "status": "active", "cu_grade": 0.08, "fe_grade": 65.8, "au_grade": 0, "issued_at": 1732801300, "issued_by": "assayer", "note": ""},
+  {"code": "GC-AU-9003", "sample_id": 4, "assay_run_id": 3, "cert_kind": "official", "status": "active", "cu_grade": 0.02, "fe_grade": 12.1, "au_grade": 3.85, "issued_at": 1732800100, "issued_by": "admin", "note": ""},
+  {"code": "GC-CU-SH01", "sample_id": 2, "assay_run_id": null, "cert_kind": "shadow", "status": "active", "cu_grade": 21.8, "fe_grade": 17.5, "au_grade": 0.1, "issued_at": 1732802200, "issued_by": "assayer", "note": "未封样影子草案"}
+]

@@ -1,0 +1,7 @@
+[
+  {"code": "ASY-CU-101", "sample_id": 1, "bench_id": 2, "status": "completed", "cu_pct": 22.35, "fe_pct": 18.2, "au_gpt": 0.12, "s_pct": 8.4, "started_at": 1732801250, "finished_at": 1732801800, "operator": "assayer", "note": "仲裁样"},
+  {"code": "ASY-FE-102", "sample_id": 3, "bench_id": 3, "status": "completed", "cu_pct": 0.08, "fe_pct": 65.8, "au_gpt": 0, "s_pct": 0.2, "started_at": 1732800750, "finished_at": 1732801200, "operator": "assayer", "note": ""},
+  {"code": "ASY-AU-103", "sample_id": 4, "bench_id": 4, "status": "completed", "cu_pct": 0.02, "fe_pct": 12.1, "au_gpt": 3.85, "s_pct": 0.5, "started_at": 1732799250, "finished_at": 1732800000, "operator": "admin", "note": ""},
+  {"code": "ASY-FE-104", "sample_id": 6, "bench_id": 3, "status": "running", "cu_pct": null, "fe_pct": null, "au_gpt": null, "s_pct": null, "started_at": 1732801750, "finished_at": null, "operator": "assayer", "note": "在检"},
+  {"code": "ASY-CU-105", "sample_id": 2, "bench_id": 1, "status": "pending", "cu_pct": null, "fe_pct": null, "au_gpt": null, "s_pct": null, "started_at": null, "finished_at": null, "operator": "", "note": "未封样不可开炉"}
+]

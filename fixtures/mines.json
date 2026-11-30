@@ -1,0 +1,7 @@
+[
+  {"code": "MINE-TC-01", "name": "铜山一号矿", "region": "云南东川", "ore_kind": "铜精矿", "capacity_tpy": 120000, "status": "active", "note": "露天铜矿主供矿点"},
+  {"code": "MINE-FE-02", "name": "镜铁西坑", "region": "甘肃嘉峪关", "ore_kind": "铁精矿", "capacity_tpy": 850000, "status": "active", "note": "磁铁精矿选厂产出"},
+  {"code": "MINE-AU-03", "name": "金谷岭", "region": "内蒙古锡林郭勒", "ore_kind": "金矿石", "capacity_tpy": 45000, "status": "active", "note": "岩金氧化矿"},
+  {"code": "MINE-CU-04", "name": "拉拉铜矿", "region": "四川会理", "ore_kind": "铜精矿", "capacity_tpy": 200000, "status": "active", "note": "斑岩铜矿副产"},
+  {"code": "MINE-FE-05", "name": "齐大山", "region": "辽宁鞍山", "ore_kind": "铁精矿", "capacity_tpy": 300000, "status": "suspended", "note": "井下检修暂停发运"}
+]

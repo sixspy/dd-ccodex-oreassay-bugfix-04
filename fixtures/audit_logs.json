@@ -1,0 +1,6 @@
+[
+  {"code": "AUD-SEED-01", "actor": "assayer", "action": "sample.seal", "target": "SMP-CU-001", "detail": "铜精矿封样", "created_at": 1732801200},
+  {"code": "AUD-SEED-02", "actor": "assayer", "action": "grade.official", "target": "GC-CU-9001", "detail": "出具正式铜品位证", "created_at": 1732801900},
+  {"code": "AUD-SEED-03", "actor": "assayer", "action": "moisture.lock", "target": "MC-FE-01", "detail": "锁定铁矿扣湿", "created_at": 1732801400},
+  {"code": "AUD-SEED-04", "actor": "admin", "action": "ship.release", "target": "SH-AU-5001", "detail": "金矿石发运放行", "created_at": 1732800400}
+]

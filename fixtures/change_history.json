@@ -1,0 +1,5 @@
+[
+  {"entity_type": "sample_seals", "entity_id": 1, "field_name": "status", "old_value": "draft", "new_value": "sealed", "actor": "assayer", "created_at": 1732801200},
+  {"entity_type": "moisture_cuts", "entity_id": 1, "field_name": "status", "old_value": "draft", "new_value": "locked", "actor": "assayer", "created_at": 1732801400},
+  {"entity_type": "ore_lots", "entity_id": 4, "field_name": "status", "old_value": "settling", "new_value": "released", "actor": "admin", "created_at": 1732800400}
+]

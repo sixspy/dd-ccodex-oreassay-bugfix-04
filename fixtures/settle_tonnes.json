@@ -1,0 +1,4 @@
+[
+  {"code": "ST-FE-7001", "lot_id": 3, "grade_cert_id": 2, "moisture_cut_id": 1, "dry_tonnes": 13725, "payable_cu_t": 10.98, "status": "posted", "posted_at": 1732802000, "posted_by": "assayer", "note": "铁精矿干吨交割"},
+  {"code": "ST-AU-7002", "lot_id": 4, "grade_cert_id": 3, "moisture_cut_id": 2, "dry_tonnes": 750.4, "payable_cu_t": 0.15, "status": "posted", "posted_at": 1732800300, "posted_by": "admin", "note": "金精矿结算"}
+]

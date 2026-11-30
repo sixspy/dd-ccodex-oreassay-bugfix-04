@@ -1,0 +1,6 @@
+[
+  {"code": "MC-FE-01", "lot_id": 3, "status": "locked", "cut_pct": 8.5, "locked_at": 1732801400, "locked_by": "assayer", "note": "铁路到港全水扣减"},
+  {"code": "MC-AU-01", "lot_id": 4, "status": "locked", "cut_pct": 6.2, "locked_at": 1732800200, "locked_by": "admin", "note": ""},
+  {"code": "MC-CU-01", "lot_id": 1, "status": "draft", "cut_pct": 7.8, "locked_at": null, "locked_by": "", "note": "待复核后锁定"},
+  {"code": "MC-FE-02", "lot_id": 6, "status": "draft", "cut_pct": 9.1, "locked_at": null, "locked_by": "", "note": ""}
+]
