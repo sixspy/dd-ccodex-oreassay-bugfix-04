@@ -12,6 +12,8 @@ from models import DOMAIN, PRODUCT_NAME, SKELETON, SUB_DIRECTION, USERS
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DB_PATH = DATA / "app.db"
+# 测试可注入按连接解析的库路径，避免多测试模块共享模块级 DB_PATH 互相覆盖。
+DB_PATH_RESOLVER = None
 FIXTURES = ROOT / "fixtures"
 FRONTEND = ROOT / "frontend"
 
@@ -25,9 +27,12 @@ PRODUCT_META = {
 
 def connect() -> sqlite3.Connection:
     DATA.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(DB_PATH, check_same_thread=False)
+    path = DB_PATH_RESOLVER() if DB_PATH_RESOLVER else DB_PATH
+    conn = sqlite3.connect(path, check_same_thread=False, timeout=15)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys=ON")
+    # 并发写争用时等待写锁而非立即抛 database is locked（放行吨检修锁同窗串行化）。
+    conn.execute("PRAGMA busy_timeout=15000")
     return conn
 
 
@@ -162,6 +167,15 @@ CREATE TABLE IF NOT EXISTS lock_events(
   resource_key TEXT NOT NULL,
   holder TEXT NOT NULL,
   action TEXT NOT NULL,
+  reason TEXT NOT NULL DEFAULT '',
+  created_at REAL NOT NULL
+);
+-- 放行吨检修锁：同一资源键至多一行活跃持锁，靠 PRIMARY KEY 在写事务内原子互斥。
+-- holder 记账号（审计/败痕用），owner_token 记连接级持锁者（区分同账号的并发连接）。
+CREATE TABLE IF NOT EXISTS ship_release_locks(
+  resource_key TEXT PRIMARY KEY,
+  holder TEXT NOT NULL,
+  owner_token TEXT NOT NULL,
   reason TEXT NOT NULL DEFAULT '',
   created_at REAL NOT NULL
 );

@@ -13,16 +13,15 @@ os.environ.setdefault("PYTHONPATH", str(ROOT / "backend"))
 
 import db as dbmod
 
-dbmod.DB_PATH = ROOT / "data" / "test_app.db"
-if dbmod.DB_PATH.exists():
-    dbmod.DB_PATH.unlink()
+DB_PATH = ROOT / "data" / "test_app.db"
+if DB_PATH.exists():
+    DB_PATH.unlink()
 
 from app import app  # noqa: E402
 
 
 @pytest.fixture(scope="module")
-def client():
-    dbmod.init_db()
+def client(isolated_db):
     with TestClient(app) as c:
         yield c
 

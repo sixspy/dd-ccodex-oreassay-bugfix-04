@@ -43,12 +43,12 @@ window.OALots = {
         </tbody>
       </table>
       <p class="foot" v-if="!filtered.length">暂无记录。</p>
-      <p class="foot">共 {{ filtered.length }} 条 · 接口 /api/lots</p>
+      <p class="foot">共 {{ filtered.length }} 条 · 接口 /api/lots · released 矿批须有同源 posted 交割吨</p>
     </div>
     <section class="panel help">
       <h3>业务提示</h3>
       <p>矿批取样后须先封样冻结，才能出具正式品位证并回写交割吨位。</p>
-      <p>扣湿锁定后方可交割；交割回写后方可发运放行。</p>
+      <p>扣湿锁定后方可交割；放行必核 posted 交割吨，跳吨整笔拒写回滚，released 状态不得脱离吨账空转。</p>
     </section>
   </div>`
 };

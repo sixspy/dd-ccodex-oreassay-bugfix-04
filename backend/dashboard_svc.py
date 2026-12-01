@@ -28,6 +28,22 @@ def dashboard(user=Depends(current_user)):
         moisture_locked = c("SELECT COUNT(*) FROM moisture_cuts WHERE status='locked'")
         settle_posted = c("SELECT COUNT(*) FROM settle_tonnes WHERE status='posted'")
         ship_released = c("SELECT COUNT(*) FROM ship_releases WHERE status='released'")
+        # 跳吨账漂移：已 released 但同源交割吨缺失或非 posted，总览不得当假绿。
+        drift = c(
+            """
+            SELECT COUNT(*) FROM ship_releases sr
+            LEFT JOIN settle_tonnes st ON st.id = sr.settle_id
+            WHERE sr.status='released' AND (st.id IS NULL OR st.status != 'posted')
+            """
+        )
+        # 健康放行：released 且被同源 posted 交割吨覆盖。
+        healthy_releases = c(
+            """
+            SELECT COUNT(*) FROM ship_releases sr
+            JOIN settle_tonnes st ON st.id = sr.settle_id AND st.status='posted'
+            WHERE sr.status='released'
+            """
+        )
         pending_assay = c("SELECT COUNT(*) FROM assay_runs WHERE status='running'")
         return {
             "product": PRODUCT_META["name"],
@@ -44,6 +60,8 @@ def dashboard(user=Depends(current_user)):
             "moisture_locked": moisture_locked,
             "settle_posted": settle_posted,
             "ship_released": ship_released,
+            "ship_released_without_posted_settle": drift,
+            "settle_posted_covering_releases": healthy_releases,
             "assay_running": pending_assay,
             "open_rejects": c("SELECT COUNT(*) FROM reject_reasays WHERE status='open'"),
             "lab_benches": c("SELECT COUNT(*) FROM lab_benches"),

@@ -204,6 +204,13 @@ body {
 .data-table tr.row-ok td { background: rgba(77, 154, 106, 0.06); }
 .data-table tr.row-warn td { background: rgba(201, 138, 61, 0.06); }
 .data-table tr.row-bad td { background: rgba(196, 95, 82, 0.07); }
+/* 跳吨账漂移徽章：真实账实驱动，非静态着色。 */
+.badge { display: inline-block; padding: 0.08rem 0.42rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; white-space: nowrap; }
+.badge-drift { background: rgba(196, 95, 82, 0.18); color: #ffb3aa; border: 1px solid rgba(196, 95, 82, 0.55); }
+.badge-clean { background: rgba(77, 154, 106, 0.16); color: #9ed4b0; border: 1px solid rgba(77, 154, 106, 0.45); }
+.drift-banner { margin: 0.5rem 0; padding: 0.55rem 0.7rem; border-radius: 8px; background: rgba(196, 95, 82, 0.12); border: 1px solid rgba(196, 95, 82, 0.5); color: #ffb3aa; font-size: 0.85rem; }
+.drift-banner.clean { background: rgba(77, 154, 106, 0.1); border-color: rgba(77, 154, 106, 0.4); color: #9ed4b0; }
+.stat.stat-drift .v { color: #ffb3aa; }
 .data-table tbody tr:hover td { background: rgba(200, 113, 55, 0.08); }
 .foot { font-size: 0.78rem; color: var(--slate-dim); margin: 0.35rem 0; }
 .hint { font-size: 0.84rem; color: var(--slate-dim); }

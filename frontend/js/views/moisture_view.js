@@ -43,12 +43,12 @@ window.OAMoisture = {
         </tbody>
       </table>
       <p class="foot" v-if="!filtered.length">暂无记录。</p>
-      <p class="foot">共 {{ filtered.length }} 条 · 接口 /api/moisture</p>
+      <p class="foot">共 {{ filtered.length }} 条 · 接口 /api/moisture · 仅 locked 扣湿可支撑交割回写</p>
     </div>
     <section class="panel help">
       <h3>业务提示</h3>
       <p>矿批取样后须先封样冻结，才能出具正式品位证并回写交割吨位。</p>
-      <p>扣湿锁定后方可交割；交割回写后方可发运放行。</p>
+      <p>扣湿锁定后方可回写 posted 交割吨；发运放行必核 posted 交割吨，跳吨整笔拒写、禁止未账先放。</p>
     </section>
   </div>`
 };

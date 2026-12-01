@@ -56,6 +56,7 @@ window.OAApi = (function () {
     calibrateLab: (id) => req(`/api/labs/${id}/calibrate`, { method: "POST" }),
     timeline: () => req("/api/history/timeline"),
     audit: () => req("/api/audit"),
+    reconcileShipSettle: () => req("/api/audit/reconcile/ship-settle"),
     locks: () => req("/api/locks"),
     activeLocks: () => req("/api/locks/active"),
     acquireLock: (body) => req("/api/locks/acquire", { method: "POST", body: JSON.stringify(body) }),
